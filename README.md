@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.png">
-  <img src="header-light.png" alt="Deniz. Graphic design, UI and front-end. Moldova." width="100%">
-</picture>
-
 <h1 align="center">Hi 👋, I'm Denis</h1>
 <h3 align="center">A passionate developer and designer from Moldova</h3>
 
