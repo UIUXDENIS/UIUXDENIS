@@ -12,6 +12,8 @@ I'm a graphic designer who also builds for the web. I run **Den Studio**, a desi
 | [**MEDIEM**](https://github.com/UIUXDENIS/mediem) | Interactive wheel and cards that help students work through a conflict | [Open](https://uiuxdenis.github.io/mediem/) |
 | [**Construcții Orhei**](https://github.com/UIUXDENIS/constructiiorhei) | Website for an excavation and transport service | [Open](https://uiuxdenis.github.io/constructiiorhei/) |
 | [**Istorie IX**](https://github.com/UIUXDENIS/istorie) | 9th-grade study guide to the interwar period and WWII, with flashcards and a quiz | [Open](https://uiuxdenis.github.io/istorie/) |
+| [**CRM System**](https://github.com/UIUXDENIS/crm-java) | Desktop app for clients, managers and transactions, in Java with SQLite | [Code](https://github.com/UIUXDENIS/crm-java) |
+| [**Space Dodger**](https://github.com/UIUXDENIS/space-dodger) | Arcade game, built in C# and rebuilt for the browser | [Play](https://uiuxdenis.github.io/space-dodger/) |
 
 ### Tools
 
