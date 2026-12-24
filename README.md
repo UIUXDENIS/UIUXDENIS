@@ -7,6 +7,7 @@ I'm a graphic designer who also builds for the web. I run **Den Studio**, a desi
 
 | Project | What it is | Live |
 |---|---|---|
+| [**Bulevardia**](https://github.com/UIUXDENIS/bulevardia) | Business tycoon game, from a coffee kiosk to an empire | [Play](https://uiuxdenis.github.io/bulevardia/) |
 | [**Legisland**](https://github.com/UIUXDENIS/legisland) | Digital version of a board game about rights and justice, for 4–13 players | [Play](https://uiuxdenis.github.io/legisland/) |
 | [**MEDIEM**](https://github.com/UIUXDENIS/mediem) | Interactive wheel and cards that help students work through a conflict | [Open](https://uiuxdenis.github.io/mediem/) |
 | [**Construcții Orhei**](https://github.com/UIUXDENIS/constructiiorhei) | Website for an excavation and transport service | [Open](https://uiuxdenis.github.io/constructiiorhei/) |
